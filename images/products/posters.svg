@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап плаката</title>
+  <rect width="400" height="300" fill="#FBE6F1"/>
+  <rect y="262" width="400" height="38" fill="#E9D3DF"/>
+  <g>
+    <rect x="125" y="28" width="150" height="212" fill="#FFD500"/>
+  </g>
+  <circle cx="200" cy="105" r="52" fill="#E6007E"/>
+  <polygon points="140,200 185,120 230,200" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+  <rect x="140" y="208" width="90" height="10" rx="3" fill="#1A1A1A"/>
+  <rect x="140" y="223" width="60" height="6" rx="3" fill="#1A1A1A"/>
+  <rect x="115" y="22" width="34" height="12" fill="#FFFFFF" fill-opacity="0.75" transform="rotate(-25 132 28)"/>
+  <rect x="251" y="22" width="34" height="12" fill="#FFFFFF" fill-opacity="0.75" transform="rotate(25 268 28)"/>
+</svg>

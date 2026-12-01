@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап роль-апу</title>
+  <rect width="400" height="300" fill="#FBE6F1"/>
+  <rect y="270" width="400" height="30" fill="#E9D3DF"/>
+  <g>
+    <rect x="152" y="22" width="96" height="242" fill="#FFFFFF"/>
+    <rect x="140" y="260" width="120" height="16" rx="6" fill="#1A1A1A"/>
+  </g>
+  <rect x="152" y="22" width="96" height="80" fill="#00A3E0"/>
+  <circle cx="200" cy="140" r="30" fill="#E6007E"/>
+  <circle cx="214" cy="128" r="14" fill="#FFD500" style="mix-blend-mode:multiply"/>
+    <rect x="166" y="188" width="68" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="166" y="200" width="52" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="166" y="212" width="60" height="6" rx="4" fill="#DDD8CE"/>
+  <rect x="166" y="230" width="68" height="16" rx="8" fill="#1A1A1A"/>
+  <rect x="148" y="16" width="104" height="8" rx="3" fill="#6B6B6B"/>
+</svg>

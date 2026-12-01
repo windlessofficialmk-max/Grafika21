@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап календаря</title>
+  <rect width="400" height="300" fill="#E6F4FA"/>
+  <g>
+    <rect x="115" y="34" width="170" height="242" rx="4" fill="#FFFFFF"/>
+  </g>
+  <rect x="115" y="34" width="170" height="110" fill="#00A3E0"/>
+  <circle cx="240" cy="70" r="18" fill="#FFD500"/>
+  <path d="M115 144 L160 100 L195 130 L230 95 L285 144 Z" fill="#1A1A1A"/>
+  <path d="M115 144 L150 118 L185 144 Z" fill="#E6007E"/>
+  <g fill="none" stroke="#1A1A1A" stroke-width="3">
+    <path d="M130 28v14"/><path d="M144 28v14"/><path d="M158 28v14"/><path d="M172 28v14"/><path d="M186 28v14"/><path d="M200 28v14"/><path d="M214 28v14"/><path d="M228 28v14"/><path d="M242 28v14"/><path d="M256 28v14"/><path d="M270 28v14"/>
+  </g>
+  <rect x="130" y="154" width="70" height="9" rx="4" fill="#1A1A1A"/>
+  <g fill="#DDD8CE">
+    <rect x="130" y="174" width="14" height="11" rx="2"/><rect x="151" y="174" width="14" height="11" rx="2"/><rect x="172" y="174" width="14" height="11" rx="2"/><rect x="193" y="174" width="14" height="11" rx="2"/><rect x="214" y="174" width="14" height="11" rx="2"/><rect x="235" y="174" width="14" height="11" rx="2"/><rect x="256" y="174" width="14" height="11" rx="2"/><rect x="130" y="192" width="14" height="11" rx="2"/><rect x="151" y="192" width="14" height="11" rx="2"/><rect x="172" y="192" width="14" height="11" rx="2"/><rect x="193" y="192" width="14" height="11" rx="2"/><rect x="214" y="192" width="14" height="11" rx="2"/><rect x="235" y="192" width="14" height="11" rx="2"/><rect x="256" y="192" width="14" height="11" rx="2"/><rect x="130" y="210" width="14" height="11" rx="2"/><rect x="151" y="210" width="14" height="11" rx="2"/><rect x="172" y="210" width="14" height="11" rx="2"/><rect x="193" y="210" width="14" height="11" rx="2"/><rect x="214" y="210" width="14" height="11" rx="2"/><rect x="235" y="210" width="14" height="11" rx="2"/><rect x="256" y="210" width="14" height="11" rx="2"/><rect x="130" y="228" width="14" height="11" rx="2"/><rect x="151" y="228" width="14" height="11" rx="2"/><rect x="172" y="228" width="14" height="11" rx="2"/><rect x="193" y="228" width="14" height="11" rx="2"/><rect x="214" y="228" width="14" height="11" rx="2"/><rect x="235" y="228" width="14" height="11" rx="2"/><rect x="256" y="228" width="14" height="11" rx="2"/><rect x="130" y="246" width="14" height="11" rx="2"/><rect x="151" y="246" width="14" height="11" rx="2"/><rect x="172" y="246" width="14" height="11" rx="2"/><rect x="193" y="246" width="14" height="11" rx="2"/><rect x="214" y="246" width="14" height="11" rx="2"/><rect x="235" y="246" width="14" height="11" rx="2"/><rect x="256" y="246" width="14" height="11" rx="2"/>
+  </g>
+  <rect x="172" y="210" width="14" height="11" rx="2" fill="#E6007E"/>
+</svg>

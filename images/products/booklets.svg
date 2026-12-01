@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап буклета</title>
+  <rect width="400" height="300" fill="#E6F4FA"/>
+  <g>
+    <polygon points="70,72 160,60 160,240 70,252" fill="#FFFFFF"/>
+    <polygon points="160,60 250,74 250,254 160,240" fill="#F1EFEA"/>
+    <polygon points="250,74 340,62 340,242 250,254" fill="#FFFFFF"/>
+  </g>
+  <polygon points="70,72 160,60 160,120 70,132" fill="#00A3E0"/>
+  <circle cx="205" cy="118" r="28" fill="#E6007E"/>
+  <circle cx="295" cy="110" r="20" fill="#FFD500"/>
+  <g fill="#DDD8CE">
+    <polygon points="82,150 148,141 148,148 82,157"/>
+    <polygon points="82,166 140,158 140,165 82,173"/>
+    <polygon points="82,182 148,173 148,180 82,189"/>
+    <polygon points="172,168 238,178 238,185 172,175"/>
+    <polygon points="172,184 230,193 230,200 172,191"/>
+    <polygon points="262,150 328,141 328,148 262,157"/>
+    <polygon points="262,166 320,158 320,165 262,173"/>
+  </g>
+</svg>

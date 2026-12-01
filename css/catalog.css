@@ -1,0 +1,33 @@
+/* =========================================================
+   Сторінка каталогу: сітка карток, підсвічування
+   ========================================================= */
+
+/* ---------- Сітка карток ---------- */
+.catalog__list {
+  list-style: none;
+}
+
+.catalog__item {
+  min-width: 0;
+}
+
+/* Картка, на яку перейшли за якорем з головної */
+.product-card:target {
+  border-color: var(--magenta);
+  box-shadow: 0 0 0 3px var(--magenta);
+}
+
+.product-card:hover {
+  border-color: var(--ink);
+}
+
+.catalog__note {
+  max-width: 760px;
+  margin: var(--space-7) 0 0;
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--white);
+  border: 1px dashed var(--line);
+  border-left: 4px solid var(--yellow);
+  border-radius: var(--radius);
+  color: var(--gray);
+}

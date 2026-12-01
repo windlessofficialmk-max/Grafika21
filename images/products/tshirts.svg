@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап футболки</title>
+  <rect width="400" height="300" fill="#FFF5C7"/>
+  <g>
+    <path d="M150 52 L182 40 Q200 58 218 40 L250 52 L292 92 L266 120 L250 106 L250 266 L150 266 L150 106 L134 120 L108 92 Z" fill="#FFFFFF"/>
+  </g>
+  <path d="M182 40 Q200 58 218 40" fill="none" stroke="#DDD8CE" stroke-width="3"/>
+    <g style="isolation:isolate">
+      <circle cx="180" cy="125" r="18" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+      <circle cx="202" cy="125" r="18" fill="#E6007E" style="mix-blend-mode:multiply"/>
+      <circle cx="180" cy="147" r="18" fill="#FFD500" style="mix-blend-mode:multiply"/>
+      <circle cx="202" cy="147" r="18" fill="#1A1A1A" style="mix-blend-mode:multiply"/>
+    </g>
+  <rect x="166" y="190" width="68" height="8" rx="4" fill="#1A1A1A"/>
+</svg>

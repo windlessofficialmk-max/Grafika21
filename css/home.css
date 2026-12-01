@@ -1,0 +1,269 @@
+/* =========================================================
+   Головна сторінка: hero, переваги, послуги, кроки,
+   міні-портфоліо, CTA-банер
+   ========================================================= */
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: var(--space-8) 0 var(--space-9);
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-7);
+}
+
+.hero__title {
+  margin-bottom: var(--space-5);
+}
+
+/* Акцентна частина заголовка з «маркерним» підкресленням */
+.hero__accent {
+  background: linear-gradient(transparent 62%, var(--yellow) 62%, var(--yellow) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.hero__lead {
+  max-width: 560px;
+  margin-bottom: var(--space-6);
+  font-size: var(--fs-lg);
+  color: var(--gray);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-7);
+}
+
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5) var(--space-6);
+  list-style: none;
+  font-size: var(--fs-sm);
+  color: var(--gray);
+}
+
+.hero__fact {
+  max-width: 150px;
+}
+
+.hero__fact-value {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+/* Ілюстрація: один мокап плаката по центру колонки */
+.hero__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hero__img {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* ---------- Переваги ---------- */
+.features {
+  list-style: none;
+}
+
+.feature .card__title {
+  font-size: 1rem;
+}
+
+/* ---------- Популярні послуги ---------- */
+.services {
+  list-style: none;
+}
+
+/* ---------- Як ми працюємо ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5);
+  list-style: none;
+  counter-reset: none;
+}
+
+.step {
+  position: relative;
+  padding: var(--space-5);
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+/* Стрілка між кроками на десктопі */
+.step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 46px;
+  right: calc(var(--space-5) * -1 + 4px);
+  width: calc(var(--space-5) - 8px);
+  height: 2px;
+  background-color: var(--ink);
+}
+
+.step__num {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-5);
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--line);
+}
+
+.step:nth-child(1) .step__num {
+  color: var(--cyan);
+}
+
+.step:nth-child(2) .step__num {
+  color: var(--magenta);
+}
+
+.step:nth-child(3) .step__num {
+  color: var(--yellow);
+}
+
+.step:nth-child(4) .step__num {
+  color: var(--ink);
+}
+
+.step__icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--space-4);
+}
+
+.step__title {
+  margin-bottom: var(--space-2);
+  font-size: 1rem;
+}
+
+.step__text {
+  margin: 0;
+  color: var(--gray);
+}
+
+/* ---------- Міні-портфоліо ---------- */
+.mini-works {
+  list-style: none;
+}
+
+.mini-work {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.mini-work__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mini-work__caption {
+  position: absolute;
+  left: var(--space-3);
+  right: var(--space-3);
+  bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--ink);
+  border-radius: var(--radius);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.mini-work:hover {
+  color: var(--white);
+}
+
+.mini-work:hover .mini-work__caption {
+  background-color: var(--yellow);
+  color: var(--ink);
+}
+
+.mini-work:focus-visible {
+  outline-color: var(--yellow);
+}
+
+/* ---------- CTA-банер ---------- */
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-8) var(--space-7);
+  background-color: var(--yellow);
+  border-radius: var(--radius-lg);
+}
+
+.cta__content {
+  max-width: 620px;
+}
+
+.cta__title {
+  margin-bottom: var(--space-3);
+}
+
+.cta__text {
+  margin: 0;
+  font-size: var(--fs-lg);
+}
+
+.cta__btn {
+  flex-shrink: 0;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 991.98px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .step:not(:last-child)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .hero {
+    padding: var(--space-6) 0 var(--space-8);
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cta {
+    padding: var(--space-7) var(--space-5);
+  }
+
+  .cta__btn {
+    width: 100%;
+  }
+}

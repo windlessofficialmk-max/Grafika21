@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап флаєрів</title>
+  <rect width="400" height="300" fill="#E6F4FA"/>
+  <g>
+    <rect x="80" y="70" width="120" height="170" rx="3" fill="#FFFFFF" transform="rotate(-14 140 240)"/>
+    <rect x="210" y="65" width="120" height="170" rx="3" fill="#FFD500" transform="rotate(12 270 240)"/>
+  </g>
+  <g>
+    <rect x="140" y="50" width="120" height="170" rx="3" fill="#FFFFFF"/>
+    <rect x="140" y="50" width="120" height="62" fill="#00A3E0"/>
+    <circle cx="225" cy="80" r="18" fill="#E6007E"/>
+    <rect x="152" y="70" width="50" height="7" rx="4" fill="#FFFFFF"/>
+    <rect x="152" y="83" width="35" height="7" rx="4" fill="#FFFFFF"/>
+    <rect x="152" y="126" width="96" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="152" y="138" width="80" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="152" y="150" width="90" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="152" y="162" width="60" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="152" y="190" width="56" height="16" rx="8" fill="#1A1A1A"/>
+  </g>
+</svg>

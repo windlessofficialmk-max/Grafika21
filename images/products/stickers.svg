@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап наклейок</title>
+  <rect width="400" height="300" fill="#E6F4FA"/>
+  <g>
+    <circle cx="140" cy="140" r="70" fill="#E6007E"/>
+    <rect x="215" y="75" width="110" height="110" rx="22" fill="#00A3E0"/>
+    <circle cx="270" cy="230" r="38" fill="#FFD500"/>
+    <circle cx="95" cy="240" r="28" fill="#1A1A1A"/>
+  </g>
+  <circle cx="140" cy="140" r="56" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M140 105 l10 22 24 3 -18 16 5 24 -21 -12 -21 12 5 -24 -18 -16 24 -3z" fill="#FFFFFF"/>
+  <path d="M325 163 L325 185 L303 185 Z" fill="#F4F2EE"/>
+  <circle cx="270" cy="130" r="22" fill="#FFFFFF"/>
+  <text x="270" y="238" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="20" fill="#1A1A1A">A+</text>
+  <circle cx="95" cy="240" r="10" fill="#FFD500"/>
+</svg>

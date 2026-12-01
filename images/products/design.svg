@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап робочого місця дизайнера</title>
+  <rect width="400" height="300" fill="#ECE8E0"/>
+  <rect x="180" y="210" width="40" height="40" fill="#1A1A1A"/>
+  <rect x="140" y="248" width="120" height="10" rx="5" fill="#1A1A1A"/>
+  <g>
+    <rect x="60" y="40" width="280" height="176" rx="12" fill="#1A1A1A"/>
+  </g>
+  <rect x="70" y="50" width="260" height="156" rx="4" fill="#F7F5F0"/>
+  <rect x="70" y="50" width="30" height="156" fill="#E5E1D8"/>
+  <rect x="77" y="62" width="16" height="16" rx="3" fill="#00A3E0"/>
+  <rect x="77" y="84" width="16" height="16" rx="3" fill="#E6007E"/>
+  <rect x="77" y="106" width="16" height="16" rx="3" fill="#FFD500"/>
+  <rect x="77" y="128" width="16" height="16" rx="3" fill="#1A1A1A"/>
+  <path d="M120 170 C 160 60, 230 200, 300 90" fill="none" stroke="#E6007E" stroke-width="4"/>
+  <path d="M120 170 L160 85 M300 90 L250 160" stroke="#00A3E0" stroke-width="1.5"/>
+  <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2">
+    <rect x="114" y="164" width="12" height="12"/>
+    <rect x="294" y="84" width="12" height="12"/>
+    <circle cx="160" cy="85" r="5"/>
+    <circle cx="250" cy="160" r="5"/>
+  </g>
+</svg>

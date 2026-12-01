@@ -1,0 +1,336 @@
+/* =========================================================
+   Сторінка калькулятора: форма параметрів і sticky-підсумок
+   ========================================================= */
+
+/* ---------- Розкладка: форма + підсумок ---------- */
+.calc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+  align-items: start;
+  gap: var(--space-6);
+}
+
+.calc__noscript {
+  grid-column: 1 / -1;
+  padding: var(--space-4);
+  background-color: var(--error-bg);
+  border-radius: var(--radius);
+  color: var(--error);
+}
+
+.calc__form {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+/* ---------- Групи полів ---------- */
+.calc__group {
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 var(--space-6);
+  border: 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.calc__group:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.calc__legend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding: 0;
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+/* Номер кроку у кольорах CMYK */
+.calc__step {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--radius-round);
+  background-color: var(--cyan);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+}
+
+.calc__group:nth-child(2) .calc__step {
+  background-color: var(--magenta);
+  color: var(--white);
+}
+
+.calc__group:nth-child(3) .calc__step {
+  background-color: var(--yellow);
+}
+
+.calc__group:nth-child(4) .calc__step {
+  background-color: var(--ink);
+  color: var(--white);
+}
+
+.calc__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.calc__field--full {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Тираж і швидкі кнопки ---------- */
+.qty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.qty__input {
+  flex: 1 1 160px;
+  width: auto;
+  font-weight: 700;
+}
+
+.qty-quick {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.qty-quick__btn {
+  min-width: 64px;
+  min-height: 48px;
+  padding: 0 var(--space-3);
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-weight: 700;
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.qty-quick__btn:hover {
+  border-color: var(--ink);
+}
+
+.qty-quick__btn[aria-pressed="true"] {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+/* ---------- Опції ---------- */
+.calc__options {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.calc-option {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.calc-option:hover {
+  border-color: var(--gray);
+}
+
+.calc-option:has(.check__input:checked) {
+  border-color: var(--magenta);
+  background-color: var(--paper);
+}
+
+.calc-option__name {
+  font-weight: 700;
+}
+
+.calc-option__price {
+  font-size: var(--fs-sm);
+  color: var(--gray);
+}
+
+.calc-option__note {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--magenta-text);
+}
+
+.switch__text {
+  line-height: 1.4;
+}
+
+/* ---------- Підсумок ---------- */
+.summary {
+  position: sticky;
+  top: calc(var(--header-h) + var(--space-5));
+  padding: var(--space-6);
+  background-color: var(--ink);
+  border-radius: var(--radius-lg);
+  color: var(--text-on-dark);
+}
+
+.summary__title {
+  margin-bottom: var(--space-3);
+  font-size: 1.375rem;
+}
+
+.summary__product {
+  margin-bottom: var(--space-4);
+  font-size: var(--fs-sm);
+  color: var(--muted-on-dark);
+}
+
+.summary__list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+}
+
+.summary__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px dashed var(--ink-soft);
+}
+
+.summary__row dd {
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.summary__row--sub {
+  padding: 0;
+  border: 0;
+}
+
+.summary__row--sub dd {
+  width: 100%;
+  white-space: normal;
+  font-weight: 400;
+}
+
+.summary__row--discount dd {
+  color: var(--yellow);
+}
+
+/* Неактивний рядок (термінове вимкнено) */
+.summary__row--off {
+  opacity: 0.5;
+}
+
+.summary__badge {
+  display: inline-block;
+  margin-left: var(--space-1);
+  padding: 0 var(--space-2);
+  background-color: var(--yellow);
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.summary__sublist {
+  display: grid;
+  gap: 2px;
+  margin-top: calc(var(--space-1) * -1);
+  padding-left: var(--space-4);
+  font-size: var(--fs-sm);
+  color: var(--muted-on-dark);
+}
+
+.summary__note {
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--ink-soft);
+  border-left: 3px solid var(--yellow);
+  border-radius: 6px;
+  font-size: var(--fs-sm);
+}
+
+.summary__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.summary__total-label {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.summary__total-value {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--white);
+}
+
+.summary__unit {
+  margin-bottom: var(--space-5);
+  text-align: right;
+  font-size: var(--fs-sm);
+  color: var(--muted-on-dark);
+}
+
+.summary__invalid {
+  margin-bottom: var(--space-5);
+  padding: var(--space-4);
+  background-color: var(--ink-soft);
+  border-left: 3px solid var(--magenta);
+  border-radius: 6px;
+}
+
+.summary__hint {
+  margin: var(--space-3) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--muted-on-dark);
+}
+
+.summary :focus-visible {
+  outline-color: var(--yellow);
+}
+
+/* ---------- Адаптив: підсумок під формою ---------- */
+@media (max-width: 991.98px) {
+  .calc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .calc__form {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .calc__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary {
+    padding: var(--space-5);
+  }
+
+  .qty-quick {
+    flex: 1 1 100%;
+  }
+
+  .qty-quick__btn {
+    flex: 1;
+  }
+}

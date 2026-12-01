@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап банера</title>
+  <rect width="400" height="300" fill="#FBE6F1"/>
+  <path d="M20 60 L40 80 M380 60 L360 80 M20 240 L40 220 M380 240 L360 220" stroke="#1A1A1A" stroke-width="2"/>
+  <g>
+    <rect x="40" y="80" width="320" height="140" rx="2" fill="#E6007E"/>
+  </g>
+  <circle cx="300" cy="150" r="46" fill="#FFD500"/>
+  <text x="300" y="160" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="26" fill="#1A1A1A">50%</text>
+  <text x="66" y="140" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="30" fill="#FFFFFF">SALE</text>
+    <rect x="66" y="162" width="150" height="8" rx="4" fill="#FFFFFF"/>
+    <rect x="66" y="178" width="110" height="8" rx="4" fill="#FFFFFF"/>
+  <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2">
+    <circle cx="52" cy="92" r="5"/><circle cx="52" cy="208" r="5"/><circle cx="200" cy="92" r="5"/><circle cx="200" cy="208" r="5"/><circle cx="348" cy="92" r="5"/><circle cx="348" cy="208" r="5"/>
+  </g>
+</svg>

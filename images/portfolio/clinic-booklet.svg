@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+  <title>Буклет медичного центру «Здоров’я+»</title>
+  <rect width="1200" height="600" fill="#E6F4FA"/>
+  <g>
+    <polygon points="230,110 480,85 480,505 230,530" fill="#FFFFFF"/>
+    <polygon points="480,85 730,112 730,532 480,505" fill="#F1F7FA"/>
+    <polygon points="730,112 980,85 980,505 730,532" fill="#FFFFFF"/>
+  </g>
+  <polygon points="230,110 480,85 480,230 230,255" fill="#00A3E0"/>
+  <path d="M330 150 h30 v-30 h30 v30 h30 v30 h-30 v30 h-30 v-30 h-30 z" fill="#FFFFFF" transform="skewY(-5.7) translate(0 33)"/>
+  <text x="520" y="190" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="34" fill="#1A1A1A" transform="skewY(6.1) translate(0 -52)">ЗДОРОВ’Я+</text>
+  <g fill="#DDD8CE">
+    <polygon points="520,230 700,249 700,261 520,242"/><polygon points="520,264 660,283 660,295 520,276"/><polygon points="520,298 700,317 700,329 520,310"/><polygon points="520,332 660,351 660,363 520,344"/><polygon points="520,366 700,385 700,397 520,378"/><polygon points="520,400 660,419 660,431 520,412"/><polygon points="520,434 700,453 700,465 520,446"/>
+    <polygon points="260,300 450,281 450,293 260,312"/><polygon points="260,334 400,315 400,327 260,346"/><polygon points="260,368 450,349 450,361 260,380"/><polygon points="260,402 400,383 400,395 260,414"/><polygon points="260,436 450,417 450,429 260,448"/><polygon points="260,470 400,451 400,463 260,482"/>
+  </g>
+  <circle cx="855" cy="230" r="80" fill="#00A3E0" fill-opacity="0.25"/>
+  <circle cx="855" cy="215" r="28" fill="#00A3E0"/>
+  <path d="M800 290 Q855 230 910 290 Z" fill="#00A3E0"/>
+  <g fill="#DDD8CE">
+    <polygon points="760,360 950,343 950,355 760,372"/><polygon points="760,394 910,377 910,389 760,406"/><polygon points="760,428 950,411 950,423 760,440"/><polygon points="760,462 910,445 910,457 760,474"/>
+  </g>
+</svg>

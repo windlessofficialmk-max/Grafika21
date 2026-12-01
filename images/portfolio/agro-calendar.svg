@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img">
+  <title>Календар 2027 «Агро-Південь»</title>
+  <rect width="600" height="800" fill="#ECE8E0"/>
+  <g>
+    <rect x="80" y="70" width="440" height="680" rx="6" fill="#FFFFFF"/>
+  </g>
+  <rect x="80" y="70" width="440" height="360" fill="#BFE7F7"/>
+  <circle cx="420" cy="170" r="54" fill="#FFD500"/>
+  <path d="M80 300 Q220 240 520 290 L520 430 L80 430 Z" fill="#7BAF3C"/>
+  <path d="M80 430 L240 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M130 430 L258 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M180 430 L276 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M230 430 L294 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M280 430 L312 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M330 430 L330 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M380 430 L348 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M430 430 L366 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/><path d="M480 430 L384 300" stroke="#FFD500" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#1A1A1A" stroke-width="5">
+    <path d="M110 56v28"/><path d="M138 56v28"/><path d="M166 56v28"/><path d="M194 56v28"/><path d="M222 56v28"/><path d="M250 56v28"/><path d="M278 56v28"/><path d="M306 56v28"/><path d="M334 56v28"/><path d="M362 56v28"/><path d="M390 56v28"/><path d="M418 56v28"/><path d="M446 56v28"/><path d="M474 56v28"/>
+  </g>
+  <text x="110" y="490" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="44" fill="#1A1A1A">2027</text>
+  <text x="300" y="488" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="20" fill="#6B6B6B">АГРО-ПІВДЕНЬ</text>
+  <g fill="#ECE8E0">
+    <rect x="110" y="520" width="44" height="30" rx="4"/><rect x="166" y="520" width="44" height="30" rx="4"/><rect x="222" y="520" width="44" height="30" rx="4"/><rect x="278" y="520" width="44" height="30" rx="4"/><rect x="334" y="520" width="44" height="30" rx="4"/><rect x="390" y="520" width="44" height="30" rx="4"/><rect x="446" y="520" width="44" height="30" rx="4"/><rect x="110" y="562" width="44" height="30" rx="4"/><rect x="166" y="562" width="44" height="30" rx="4"/><rect x="222" y="562" width="44" height="30" rx="4"/><rect x="278" y="562" width="44" height="30" rx="4"/><rect x="334" y="562" width="44" height="30" rx="4"/><rect x="390" y="562" width="44" height="30" rx="4"/><rect x="446" y="562" width="44" height="30" rx="4"/><rect x="110" y="604" width="44" height="30" rx="4"/><rect x="166" y="604" width="44" height="30" rx="4"/><rect x="222" y="604" width="44" height="30" rx="4"/><rect x="278" y="604" width="44" height="30" rx="4"/><rect x="334" y="604" width="44" height="30" rx="4"/><rect x="390" y="604" width="44" height="30" rx="4"/><rect x="446" y="604" width="44" height="30" rx="4"/><rect x="110" y="646" width="44" height="30" rx="4"/><rect x="166" y="646" width="44" height="30" rx="4"/><rect x="222" y="646" width="44" height="30" rx="4"/><rect x="278" y="646" width="44" height="30" rx="4"/><rect x="334" y="646" width="44" height="30" rx="4"/><rect x="390" y="646" width="44" height="30" rx="4"/><rect x="446" y="646" width="44" height="30" rx="4"/><rect x="110" y="688" width="44" height="30" rx="4"/><rect x="166" y="688" width="44" height="30" rx="4"/><rect x="222" y="688" width="44" height="30" rx="4"/><rect x="278" y="688" width="44" height="30" rx="4"/><rect x="334" y="688" width="44" height="30" rx="4"/><rect x="390" y="688" width="44" height="30" rx="4"/><rect x="446" y="688" width="44" height="30" rx="4"/>
+  </g>
+  <rect x="222" y="562" width="44" height="30" rx="4" fill="#E6007E"/>
+  <rect x="446" y="604" width="44" height="30" rx="4" fill="#00A3E0"/>
+</svg>

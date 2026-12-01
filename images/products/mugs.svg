@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап чашки</title>
+  <rect width="400" height="300" fill="#FFF5C7"/>
+  <ellipse cx="195" cy="250" rx="90" ry="12" fill="#1A1A1A" fill-opacity="0.12"/>
+  <g>
+    <path d="M250 120 a42 42 0 0 1 0 84" fill="none" stroke="#FFFFFF" stroke-width="18"/>
+    <rect x="125" y="80" width="135" height="168" rx="14" fill="#FFFFFF"/>
+  </g>
+  <ellipse cx="192" cy="84" rx="66" ry="10" fill="#EDEAE3"/>
+    <g style="isolation:isolate">
+      <circle cx="160" cy="135" r="20" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+      <circle cx="184" cy="135" r="20" fill="#E6007E" style="mix-blend-mode:multiply"/>
+      <circle cx="160" cy="159" r="20" fill="#FFD500" style="mix-blend-mode:multiply"/>
+      <circle cx="184" cy="159" r="20" fill="#1A1A1A" style="mix-blend-mode:multiply"/>
+    </g>
+  <rect x="150" y="200" width="84" height="8" rx="4" fill="#1A1A1A"/>
+  <rect x="235" y="90" width="12" height="150" rx="6" fill="#F7F5F0" fill-opacity="0.8"/>
+</svg>

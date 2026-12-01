@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" role="img">
+  <title>Мокап плаката</title>
+  <rect width="300" height="420" fill="#FFD500"/>
+  <circle cx="150" cy="170" r="105" fill="#E6007E"/>
+    <g style="isolation:isolate">
+      <circle cx="95" cy="120" r="44" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+      <circle cx="153" cy="120" r="44" fill="#E6007E" style="mix-blend-mode:multiply"/>
+      <circle cx="95" cy="178" r="44" fill="#FFD500" style="mix-blend-mode:multiply"/>
+      <circle cx="153" cy="178" r="44" fill="#1A1A1A" style="mix-blend-mode:multiply"/>
+    </g>
+  <text x="28" y="340" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="34" fill="#1A1A1A">ДРУК</text>
+  <text x="28" y="378" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="20" fill="#1A1A1A">ідей і кольору</text>
+  <rect x="28" y="394" width="120" height="6" rx="3" fill="#1A1A1A"/>
+</svg>

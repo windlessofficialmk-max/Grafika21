@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+  <title>Айдентика крамниці «Півонія»</title>
+  <rect width="1200" height="600" fill="#FBE6F1"/>
+  <g>
+    <path d="M140 160 L420 160 L450 560 L110 560 Z" fill="#C9A27A"/>
+  </g>
+  <path d="M220 160 Q280 80 340 160" fill="none" stroke="#8C6A48" stroke-width="10"/>
+  <circle cx="280" cy="340" r="70" fill="#E6007E"/><circle cx="240" cy="310" r="40" fill="#F25AA8"/><circle cx="320" cy="310" r="40" fill="#F25AA8"/><circle cx="280" cy="295" r="36" fill="#FF8CC6"/><circle cx="280" cy="340" r="22" fill="#FFD500"/>
+  <text x="280" y="490" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="30" fill="#1A1A1A">ПІВОНІЯ</text>
+  <g transform="rotate(-6 650 330)">
+    <rect x="520" y="230" width="300" height="170" rx="6" fill="#FFFFFF"/>
+    <circle cx="580" cy="300" r="34" fill="#E6007E"/>
+    <circle cx="580" cy="300" r="12" fill="#FFD500"/>
+    <text x="630" y="300" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="26" fill="#1A1A1A">ПІВОНІЯ</text>
+    <rect x="632" y="320" width="140" height="8" rx="4" fill="#DDD8CE"/>
+    <rect x="632" y="338" width="110" height="8" rx="4" fill="#DDD8CE"/>
+  </g>
+  <g transform="rotate(8 970 330)">
+    <path d="M900 180 L1040 180 L1040 460 L900 460 L900 220 Z" fill="#E6007E"/>
+    <circle cx="970" cy="215" r="12" fill="#FBE6F1"/>
+    <text x="970" y="330" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">ДЛЯ</text>
+    <text x="970" y="362" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">ТЕБЕ</text>
+    <circle cx="970" cy="410" r="16" fill="#FFD500"/>
+  </g>
+  <path d="M970 140 Q940 170 960 200" fill="none" stroke="#1A1A1A" stroke-width="3"/>
+</svg>

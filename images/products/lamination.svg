@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап ламінатора</title>
+  <rect width="400" height="300" fill="#ECE8E0"/>
+  <g>
+    <rect x="135" y="40" width="130" height="160" fill="#FFFFFF" transform="rotate(-4 200 120)"/>
+  </g>
+  <g transform="rotate(-4 200 120)">
+    <rect x="135" y="40" width="130" height="70" fill="#E6007E"/>
+    <circle cx="225" cy="75" r="20" fill="#FFD500"/>
+    <rect x="150" y="125" width="100" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="150" y="137" width="80" height="6" rx="4" fill="#DDD8CE"/>
+    <rect x="150" y="149" width="90" height="6" rx="4" fill="#DDD8CE"/>
+    <path d="M135 40 L195 40 L135 120 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+    <path d="M215 40 L245 40 L135 186 L135 146 Z" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+  <g>
+    <rect x="80" y="170" width="240" height="78" rx="14" fill="#1A1A1A"/>
+  </g>
+  <rect x="110" y="178" width="180" height="8" rx="4" fill="#444444"/>
+  <circle cx="290" cy="222" r="7" fill="#00A3E0"/>
+  <rect x="110" y="216" width="70" height="10" rx="5" fill="#6B6B6B"/>
+</svg>

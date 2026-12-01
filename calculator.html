@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор вартості друку | Grafika21</title>
+  <meta name="description" content="Онлайн-калькулятор вартості друку візиток, флаєрів, буклетів, плакатів, наклейок і календарів.">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <!-- Google Fonts лише для заголовків (Unbounded), текстовий шрифт Fixel Text локальний (css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;display=swap">
+  <!-- Стилі: спільні та сторінкові -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/calculator.css">
+  <!-- Скрипти (звичайні, без модулів: сайт працює з file://) -->
+  <script src="js/main.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <!-- ===== Хедер: логотип, меню, кнопка замовлення ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+            <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+            <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+          </g>
+        </svg>
+        <span class="logo__text">Grafika21</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Головна</a></li>
+          <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+          <li class="nav__item"><a class="nav__link" href="portfolio.html">Портфоліо</a></li>
+          <li class="nav__item"><a class="nav__link" href="calculator.html">Калькулятор</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="order.html">Замовити</a>
+      </nav>
+    </div>
+    <div class="cmyk-strip cmyk-strip--thin" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Шапка сторінки калькулятора ===== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлібні крихти">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Головна</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Калькулятор</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title" id="page-title">Калькулятор вартості друку</h1>
+        <p class="page-hero__lead">Оберіть продукцію і параметри: вартість перераховується одразу. Ціни орієнтовні, остаточну суму підтвердить менеджер.</p>
+      </div>
+    </section>
+
+    <!-- ===== Калькулятор: форма ліворуч, підсумок праворуч ===== -->
+    <section class="section" aria-label="Розрахунок вартості">
+      <div class="container calc">
+        <noscript>
+          <p class="calc__noscript">Для роботи калькулятора увімкніть JavaScript у браузері.</p>
+        </noscript>
+
+        <!-- Форма параметрів -->
+        <form class="calc__form card" id="calc-form" novalidate>
+          <!-- Крок 1: продукція і параметри -->
+          <fieldset class="calc__group">
+            <legend class="calc__legend"><span class="calc__step" aria-hidden="true">1</span> Продукція і параметри</legend>
+            <div class="calc__grid">
+              <div class="form-field calc__field--full">
+                <label class="form-field__label" for="calc-product">Продукція</label>
+                <select class="form-field__control" id="calc-product" name="product"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="calc-format">Формат</label>
+                <select class="form-field__control" id="calc-format" name="format"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="calc-paper">Папір</label>
+                <select class="form-field__control" id="calc-paper" name="paper"></select>
+              </div>
+              <div class="form-field calc__field--full">
+                <label class="form-field__label" for="calc-color">Кольоровість</label>
+                <select class="form-field__control" id="calc-color" name="color" aria-describedby="calc-color-hint"></select>
+                <p class="form-field__hint" id="calc-color-hint">4+0: колір з одного боку, 4+4: з двох, 1+0: чорно-білий друк.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Крок 2: тираж -->
+          <fieldset class="calc__group">
+            <legend class="calc__legend"><span class="calc__step" aria-hidden="true">2</span> Тираж</legend>
+            <div class="form-field" id="field-qty">
+              <label class="form-field__label" for="calc-qty">Кількість, шт</label>
+              <div class="qty">
+                <input class="form-field__control qty__input" type="number" id="calc-qty" name="qty" min="1" max="10000" step="1" value="100" aria-describedby="calc-qty-hint calc-qty-error">
+                <div class="qty-quick" role="group" aria-label="Швидкий вибір тиражу">
+                  <button class="qty-quick__btn" type="button" data-qty="100" aria-pressed="true">100</button>
+                  <button class="qty-quick__btn" type="button" data-qty="500" aria-pressed="false">500</button>
+                  <button class="qty-quick__btn" type="button" data-qty="1000" aria-pressed="false">1000</button>
+                </div>
+              </div>
+              <p class="form-field__hint" id="calc-qty-hint">Від 1 до 10 000 шт. Знижки: від 100 шт 10%, від 500 шт 20%, від 1000 шт 30%.</p>
+              <p class="form-field__error" id="calc-qty-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <!-- Крок 3: опції -->
+          <fieldset class="calc__group">
+            <legend class="calc__legend"><span class="calc__step" aria-hidden="true">3</span> Додаткові опції</legend>
+            <div class="calc__options">
+              <label class="check calc-option">
+                <input class="check__input" type="checkbox" id="calc-opt-laminate" name="laminate">
+                <span class="check__text">
+                  <span class="calc-option__name">Ламінування</span>
+                  <span class="calc-option__price">+15% до вартості друку після знижки</span>
+                  <span class="calc-option__note" id="calc-opt-laminate-note" hidden>Недоступно для цієї продукції</span>
+                </span>
+              </label>
+              <label class="check calc-option">
+                <input class="check__input" type="checkbox" id="calc-opt-corners" name="corners">
+                <span class="check__text">
+                  <span class="calc-option__name">Скруглення кутів</span>
+                  <span class="calc-option__price">+0,20 грн за 1 шт</span>
+                  <span class="calc-option__note" id="calc-opt-corners-note" hidden>Лише для візиток і наклейок</span>
+                </span>
+              </label>
+              <label class="check calc-option">
+                <input class="check__input" type="checkbox" id="calc-opt-design" name="design">
+                <span class="check__text">
+                  <span class="calc-option__name">Розробка макету</span>
+                  <span class="calc-option__price">+400 грн за замовлення</span>
+                  <span class="calc-option__note" id="calc-opt-design-note" hidden>Недоступно для цієї продукції</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Крок 4: термін -->
+          <fieldset class="calc__group">
+            <legend class="calc__legend"><span class="calc__step" aria-hidden="true">4</span> Термін виготовлення</legend>
+            <label class="switch">
+              <input class="switch__input" type="checkbox" id="calc-urgent" name="urgent">
+              <span class="switch__text"><strong>Термінове виготовлення за 24 год</strong><br><span class="calc-option__price">+30% до загальної суми</span></span>
+            </label>
+          </fieldset>
+        </form>
+
+        <!-- Підсумок (sticky на десктопі) -->
+        <aside class="calc__summary summary" aria-labelledby="summary-title">
+          <h2 class="summary__title" id="summary-title">Підсумок</h2>
+
+          <div id="summary-body">
+            <p class="summary__product" id="sum-product">Візитки</p>
+            <dl class="summary__list">
+              <div class="summary__row">
+                <dt>Ціна друку</dt>
+                <dd id="sum-print">0,00 грн</dd>
+              </div>
+              <div class="summary__row summary__row--discount">
+                <dt>Знижка за тираж <span class="summary__badge" id="sum-discount-rate">0%</span></dt>
+                <dd id="sum-discount">0,00 грн</dd>
+              </div>
+              <div class="summary__row">
+                <dt>Вартість опцій</dt>
+                <dd id="sum-options">0,00 грн</dd>
+              </div>
+              <div class="summary__row summary__row--sub">
+                <dt class="visually-hidden">Розбивка опцій</dt>
+                <dd><ul class="summary__sublist" id="sum-options-list" hidden></ul></dd>
+              </div>
+              <div class="summary__row" id="sum-urgent-row">
+                <dt>Термінове (+30%)</dt>
+                <dd id="sum-urgent">0,00 грн</dd>
+              </div>
+            </dl>
+            <p class="summary__note" id="sum-min" hidden>Сума менша за мінімальне замовлення, тому застосовано мінімум 150 грн.</p>
+            <div class="summary__total">
+              <span class="summary__total-label">Разом</span>
+              <strong class="summary__total-value" id="sum-total" aria-live="polite">0 грн</strong>
+            </div>
+            <p class="summary__unit">Ціна за 1 шт: <span id="sum-unit">0,00 грн</span></p>
+          </div>
+
+          <p class="summary__invalid" id="summary-invalid" hidden>Вкажіть коректний тираж від 1 до 10 000 шт., щоб побачити вартість.</p>
+
+          <a class="btn btn--primary btn--block" id="calc-order" href="order.html">Оформити замовлення</a>
+          <p class="summary__hint">Мінімальне замовлення: 150 грн. Розрахунок не є публічною офертою.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Футер: бренд, навігація, контакти, графік ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo logo--light" href="index.html">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+              <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+              <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+            </g>
+          </svg>
+          <span class="logo__text">Grafika21</span>
+        </a>
+        <p class="footer__slogan">Друкуємо ідеї</p>
+        <ul class="social">
+          <li>
+            <a class="social__link" href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 2.9 11.2c-1 .4-1 1.6.1 1.9l4.5 1.4 1.7 5.3c.3.8 1.2 1 1.8.5l2.5-2.2 4.6 3.4c.7.5 1.6.1 1.8-.7l3-14.4c.2-1.1-.9-2-1.9-1.6zm-3.1 3.6-7.9 7-.3 3.1-1.4-4.4 9.1-5.9c.4-.2.8.1.5.2z" fill="currentColor"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Навігація у футері">
+        <h2 class="footer__title">Навігація</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="calculator.html">Калькулятор</a></li>
+          <li><a href="order.html">Замовлення</a></li>
+          <li><button class="footer__link-btn" type="button" data-modal-open="about-modal">Про нас</button></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Контакти</h2>
+        <address class="footer__contacts">
+          <span>м. Миколаїв, вул. Поліграфічна, 21</span>
+          <a href="tel:+380000000000">+380 (00) 000-00-00</a>
+          <a href="mailto:info@grafika21.example">info@grafika21.example</a>
+        </address>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Графік роботи</h2>
+        <p class="footer__text">Пн-Пт 9:00-18:00<br>Сб, Нд: вихідні</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Grafika21. Демонстраційний сайт курсового проєкту, контакти вигадані.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Модальне вікно «Про нас» ===== -->
+  <div class="modal" id="about-modal" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" tabindex="-1">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрити вікно">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <img class="modal__logo" src="images/logo.svg" alt="Логотип Grafika21" width="180" height="40">
+      <h2 class="modal__title" id="about-modal-title">Про нас</h2>
+      <p class="modal__text">Поліграфічна компанія Grafika21 з 2012 року друкує в Миколаєві все, що потрібно бізнесу і людям: від візиток і флаєрів до банерів, календарів та сувенірної продукції. У нас власний цех цифрового, офсетного і широкоформатного друку, тож ми контролюємо якість на кожному етапі.</p>
+      <p class="modal__text">Ми безкоштовно перевіряємо кожен макет перед друком, підказуємо з вибором паперу і завжди називаємо фінальну ціну до запуску замовлення. Термінові тиражі виконуємо за 24 години, а готову продукцію доставляємо Новою поштою по всій Україні.</p>
+      <ul class="modal__contacts">
+        <li><strong>Адреса:</strong> м. Миколаїв, вул. Поліграфічна, 21</li>
+        <li><strong>Телефон:</strong> <a href="tel:+380000000000">+380 (00) 000-00-00</a></li>
+        <li><strong>Email:</strong> <a href="mailto:info@grafika21.example">info@grafika21.example</a></li>
+        <li><strong>Графік:</strong> Пн-Пт 9:00-18:00</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

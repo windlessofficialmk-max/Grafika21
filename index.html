@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grafika21 | Поліграфія в Миколаєві: друкуємо ідеї</title>
+  <meta name="description" content="Оперативний і широкоформатний друк, сувенірна продукція та дизайн у Миколаєві. Розрахунок вартості онлайн.">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <!-- Google Fonts лише для заголовків (Unbounded), текстовий шрифт Fixel Text локальний (css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;display=swap">
+  <!-- Стилі: спільні та сторінкові -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <!-- Скрипти (звичайні, без модулів: сайт працює з file://) -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <!-- ===== Хедер: логотип, меню, кнопка замовлення ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+            <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+            <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+          </g>
+        </svg>
+        <span class="logo__text">Grafika21</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Головна</a></li>
+          <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+          <li class="nav__item"><a class="nav__link" href="portfolio.html">Портфоліо</a></li>
+          <li class="nav__item"><a class="nav__link" href="calculator.html">Калькулятор</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="order.html">Замовити</a>
+      </nav>
+    </div>
+    <div class="cmyk-strip cmyk-strip--thin" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero: головний заголовок і композиція мокапів ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Друкуємо ідеї: <span class="hero__accent">від візитки до банера</span></h1>
+          <p class="hero__lead">Оперативний і широкоформатний друк, сувенірна продукція та дизайн. Безкоштовно перевіримо макет, надрукуємо від 1 дня і доставимо по всій Україні.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="calculator.html">Розрахувати вартість</a>
+            <a class="btn btn--outline" href="catalog.html">Каталог продукції</a>
+          </div>
+          <ul class="hero__facts">
+            <li class="hero__fact"><strong class="hero__fact-value">14</strong> видів продукції і послуг</li>
+            <li class="hero__fact"><strong class="hero__fact-value">24 год</strong> термінове виготовлення</li>
+            <li class="hero__fact"><strong class="hero__fact-value">150 грн</strong> мінімальне замовлення</li>
+          </ul>
+        </div>
+
+        <!-- Ілюстрація: мокап плаката -->
+        <div class="hero__visual">
+          <img class="hero__img" src="images/decor/hero-poster.svg" alt="Мокап плаката з кольоровими колами CMYK" width="300" height="420">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Переваги ===== -->
+    <section class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="features-title">Друкуємо швидко, чисто і без сюрпризів</h2>
+          <p class="section__lead">Повний цикл виробництва в одному місці: від перевірки файлу до доставки готового тиражу.</p>
+        </div>
+        <ul class="grid grid--4 features">
+          <li class="card card--hover feature">
+            <img class="card__icon" src="images/icons/equipment.svg" alt="" width="56" height="56">
+            <h3 class="card__title">Власне обладнання</h3>
+            <p class="card__text">Цифрові, офсетні та широкоформатні машини у власному цеху. Без посередників і зайвих націнок.</p>
+          </li>
+          <li class="card card--hover feature">
+            <img class="card__icon" src="images/icons/clock.svg" alt="" width="56" height="56">
+            <h3 class="card__title">Виготовлення від 1 дня</h3>
+            <p class="card__text">Більшість замовлень готові наступного робочого дня, а термінові ми друкуємо за 24 години.</p>
+          </li>
+          <li class="card card--hover feature">
+            <img class="card__icon" src="images/icons/file-check.svg" alt="" width="56" height="56">
+            <h3 class="card__title">Безкоштовна перевірка макету</h3>
+            <p class="card__text">Перевіримо роздільну здатність, вильоти під обріз і кольорову модель до запуску в друк.</p>
+          </li>
+          <li class="card card--hover feature">
+            <img class="card__icon" src="images/icons/truck.svg" alt="" width="56" height="56">
+            <h3 class="card__title">Доставка по Україні</h3>
+            <p class="card__text">Самовивіз у Миколаєві або відправка Новою поштою в будь-яке місто за 1-2 дні.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Популярні послуги ===== -->
+    <section class="section section--white" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__header section__header--row">
+          <div>
+            <h2 class="section__title" id="services-title">Що замовляють найчастіше</h2>
+            <p class="section__lead">Шість продуктів, з яких починає майже кожен бізнес.</p>
+          </div>
+          <a class="btn btn--outline" href="catalog.html">Увесь каталог</a>
+        </div>
+        <ul class="grid grid--3 services">
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-vizytky" tabindex="-1" aria-hidden="true">
+                <img src="images/products/vizytky.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Оперативний друк</p>
+                <h3 class="product-card__title">Візитки</h3>
+                <p class="product-card__text">Щільний картон 300-350 г/м², одно- або двосторонній друк.</p>
+                <p class="product-card__price">від <strong>1,20</strong> грн/шт</p>
+                <a class="product-card__link" href="catalog.html#product-vizytky">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-flyers" tabindex="-1" aria-hidden="true">
+                <img src="images/products/flyers.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Оперативний друк</p>
+                <h3 class="product-card__title">Флаєри та листівки</h3>
+                <p class="product-card__text">Формати A6, A5, A4 для акцій, меню доставки і запрошень.</p>
+                <p class="product-card__price">від <strong>1,60</strong> грн/шт</p>
+                <a class="product-card__link" href="catalog.html#product-flyers">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-posters" tabindex="-1" aria-hidden="true">
+                <img src="images/products/posters.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Широкоформатний друк</p>
+                <h3 class="product-card__title">Плакати</h3>
+                <p class="product-card__text">Афіші та постери A3, A2, A1 з насиченими кольорами.</p>
+                <p class="product-card__price">від <strong>18,00</strong> грн/шт</p>
+                <a class="product-card__link" href="catalog.html#product-posters">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-stickers" tabindex="-1" aria-hidden="true">
+                <img src="images/products/stickers.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Оперативний друк</p>
+                <h3 class="product-card__title">Наклейки</h3>
+                <p class="product-card__text">Самоклейний папір з порізкою по контуру для пакування.</p>
+                <p class="product-card__price">від <strong>1,00</strong> грн/шт</p>
+                <a class="product-card__link" href="catalog.html#product-stickers">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-banners" tabindex="-1" aria-hidden="true">
+                <img src="images/products/banners.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Широкоформатний друк</p>
+                <h3 class="product-card__title">Банери</h3>
+                <p class="product-card__text">Вуличні банери будь-якого розміру з люверсами по периметру.</p>
+                <p class="product-card__price">від <strong>280</strong> грн/м²</p>
+                <a class="product-card__link" href="catalog.html#product-banners">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card card--hover product-card">
+              <a class="product-card__media" href="catalog.html#product-mugs" tabindex="-1" aria-hidden="true">
+                <img src="images/products/mugs.svg" alt="" width="400" height="300" loading="lazy">
+              </a>
+              <div class="product-card__body">
+                <p class="product-card__category">Сувенірна продукція</p>
+                <h3 class="product-card__title">Чашки з друком</h3>
+                <p class="product-card__text">Повноколірний друк на кераміці, що не боїться посудомийки.</p>
+                <p class="product-card__price">від <strong>180</strong> грн/шт</p>
+                <a class="product-card__link" href="catalog.html#product-mugs">Детальніше в каталозі <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Як ми працюємо: 4 кроки ===== -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="steps-title">Як ми працюємо</h2>
+          <p class="section__lead">Чотири кроки від ідеї до готового тиражу у ваших руках.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <img class="step__icon" src="images/icons/request.svg" alt="" width="48" height="48">
+            <h3 class="step__title">Заявка</h3>
+            <p class="step__text">Порахуйте вартість у калькуляторі або залиште заявку на сайті. Менеджер уточнить деталі.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <img class="step__icon" src="images/icons/layout.svg" alt="" width="48" height="48">
+            <h3 class="step__title">Макет</h3>
+            <p class="step__text">Надсилаєте свій файл або замовляєте дизайн у нас. Перевіряємо і погоджуємо макет.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <img class="step__icon" src="images/icons/print.svg" alt="" width="48" height="48">
+            <h3 class="step__title">Друк</h3>
+            <p class="step__text">Друкуємо, ріжемо і проводимо післядрукарську обробку на власному обладнанні.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">04</span>
+            <img class="step__icon" src="images/icons/box.svg" alt="" width="48" height="48">
+            <h3 class="step__title">Видача або доставка</h3>
+            <p class="step__text">Забираєте тираж у Миколаєві або отримуєте його Новою поштою.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Міні-портфоліо ===== -->
+    <section class="section section--dark" aria-labelledby="works-title">
+      <div class="container">
+        <div class="section__header section__header--row">
+          <div>
+            <h2 class="section__title" id="works-title">Наші свіжі роботи</h2>
+            <p class="section__lead">Кілька замовлень, якими ми особливо пишаємося.</p>
+          </div>
+          <a class="btn btn--light" href="portfolio.html">Усе портфоліо</a>
+        </div>
+        <ul class="grid grid--3 mini-works">
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/coffee-cards.svg" alt="Візитки кав’ярні «Зерно» на крафт-картоні" width="800" height="600" loading="lazy">
+              <span class="mini-work__caption">Візитки для кав’ярні «Зерно»</span>
+            </a>
+          </li>
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/jazz-poster.svg" alt="Афіша джазового фестивалю з саксофоном" width="600" height="800" loading="lazy">
+              <span class="mini-work__caption">Афіша фестивалю «Jazz Open»</span>
+            </a>
+          </li>
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/bakery-stickers.svg" alt="Круглі наклейки пекарні «Колосок»" width="800" height="600" loading="lazy">
+              <span class="mini-work__caption">Наклейки для пекарні «Колосок»</span>
+            </a>
+          </li>
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/store-banner.svg" alt="Фасадний банер будівельного магазину" width="1200" height="600" loading="lazy">
+              <span class="mini-work__caption">Фасадний банер «Будмаркет»</span>
+            </a>
+          </li>
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/run-tshirts.svg" alt="Футболки для міського забігу" width="800" height="600" loading="lazy">
+              <span class="mini-work__caption">Футболки «Миколаїв Run»</span>
+            </a>
+          </li>
+          <li>
+            <a class="mini-work" href="portfolio.html">
+              <img class="mini-work__img" src="images/portfolio/florist-identity.svg" alt="Айдентика квіткової крамниці: візитки, бирки, пакет" width="1200" height="600" loading="lazy">
+              <span class="mini-work__caption">Айдентика крамниці «Півонія»</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CTA-банер: перехід у калькулятор ===== -->
+    <section class="section section--tight" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__content">
+            <h2 class="cta__title" id="cta-title">Порахуйте вартість за 1 хвилину</h2>
+            <p class="cta__text">Оберіть продукцію, формат і тираж, і калькулятор одразу покаже ціну зі знижкою.</p>
+          </div>
+          <a class="btn btn--dark cta__btn" href="calculator.html">Відкрити калькулятор</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Футер: бренд, навігація, контакти, графік ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo logo--light" href="index.html">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+              <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+              <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+            </g>
+          </svg>
+          <span class="logo__text">Grafika21</span>
+        </a>
+        <p class="footer__slogan">Друкуємо ідеї</p>
+        <ul class="social">
+          <li>
+            <a class="social__link" href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 2.9 11.2c-1 .4-1 1.6.1 1.9l4.5 1.4 1.7 5.3c.3.8 1.2 1 1.8.5l2.5-2.2 4.6 3.4c.7.5 1.6.1 1.8-.7l3-14.4c.2-1.1-.9-2-1.9-1.6zm-3.1 3.6-7.9 7-.3 3.1-1.4-4.4 9.1-5.9c.4-.2.8.1.5.2z" fill="currentColor"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Навігація у футері">
+        <h2 class="footer__title">Навігація</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="calculator.html">Калькулятор</a></li>
+          <li><a href="order.html">Замовлення</a></li>
+          <li><button class="footer__link-btn" type="button" data-modal-open="about-modal">Про нас</button></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Контакти</h2>
+        <address class="footer__contacts">
+          <span>м. Миколаїв, вул. Поліграфічна, 21</span>
+          <a href="tel:+380000000000">+380 (00) 000-00-00</a>
+          <a href="mailto:info@grafika21.example">info@grafika21.example</a>
+        </address>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Графік роботи</h2>
+        <p class="footer__text">Пн-Пт 9:00-18:00<br>Сб, Нд: вихідні</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Grafika21. Демонстраційний сайт курсового проєкту, контакти вигадані.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Модальне вікно «Про нас» ===== -->
+  <div class="modal" id="about-modal" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" tabindex="-1">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрити вікно">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <img class="modal__logo" src="images/logo.svg" alt="Логотип Grafika21" width="180" height="40">
+      <h2 class="modal__title" id="about-modal-title">Про нас</h2>
+      <p class="modal__text">Поліграфічна компанія Grafika21 з 2012 року друкує в Миколаєві все, що потрібно бізнесу і людям: від візиток і флаєрів до банерів, календарів та сувенірної продукції. У нас власний цех цифрового, офсетного і широкоформатного друку, тож ми контролюємо якість на кожному етапі.</p>
+      <p class="modal__text">Ми безкоштовно перевіряємо кожен макет перед друком, підказуємо з вибором паперу і завжди називаємо фінальну ціну до запуску замовлення. Термінові тиражі виконуємо за 24 години, а готову продукцію доставляємо Новою поштою по всій Україні.</p>
+      <ul class="modal__contacts">
+        <li><strong>Адреса:</strong> м. Миколаїв, вул. Поліграфічна, 21</li>
+        <li><strong>Телефон:</strong> <a href="tel:+380000000000">+380 (00) 000-00-00</a></li>
+        <li><strong>Email:</strong> <a href="mailto:info@grafika21.example">info@grafika21.example</a></li>
+        <li><strong>Графік:</strong> Пн-Пт 9:00-18:00</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

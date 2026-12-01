@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img">
+  <title>Логотип Grafika21</title>
+  <g style="isolation:isolate">
+    <circle cx="14" cy="14" r="10" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+    <circle cx="26" cy="14" r="10" fill="#E6007E" style="mix-blend-mode:multiply"/>
+    <circle cx="14" cy="26" r="10" fill="#FFD500" style="mix-blend-mode:multiply"/>
+    <circle cx="26" cy="26" r="10" fill="#1A1A1A" style="mix-blend-mode:multiply"/>
+  </g>
+  <text x="44" y="28" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="19" fill="#1A1A1A" textLength="132" lengthAdjust="spacingAndGlyphs">Grafika21</text>
+</svg>

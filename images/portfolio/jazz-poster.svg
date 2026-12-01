@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img">
+  <title>Афіша фестивалю «Jazz Open»</title>
+  <rect width="600" height="800" fill="#2B2B2B"/>
+  <g>
+    <rect x="60" y="50" width="480" height="700" fill="#1A1A1A"/>
+  </g>
+  <circle cx="330" cy="300" r="190" fill="#FFD500"/>
+  <circle cx="230" cy="380" r="120" fill="#E6007E" style="mix-blend-mode:multiply"/>
+  <g fill="none" stroke="#1A1A1A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M370 150 L370 330 Q370 450 280 450 Q215 450 215 390"/>
+  </g>
+  <path d="M195 380 Q215 360 240 390 L215 420 Z" fill="#1A1A1A"/>
+  <g fill="#FFD500">
+    <circle cx="370" cy="190" r="6"/><circle cx="370" cy="225" r="6"/><circle cx="370" cy="260" r="6"/><circle cx="370" cy="295" r="6"/><circle cx="370" cy="330" r="6"/>
+  </g>
+  <path d="M355 150 L395 120" stroke="#1A1A1A" stroke-width="10" stroke-linecap="round"/>
+  <text x="95" y="600" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="78" fill="#FFFFFF">JAZZ</text>
+  <text x="95" y="680" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="78" fill="#00A3E0">OPEN</text>
+  <text x="97" y="720" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Миколаїв · 12-14 червня</text>
+</svg>

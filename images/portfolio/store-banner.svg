@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+  <title>Фасадний банер «Будмаркет»</title>
+  <rect width="1200" height="600" fill="#BFE7F7"/>
+  <rect x="80" y="120" width="1040" height="480" fill="#D9D4CA"/>
+  <rect x="80" y="100" width="1040" height="30" fill="#1A1A1A"/>
+  <rect x="130" y="440" width="190" height="160" fill="#8FB8C9"/><rect x="380" y="440" width="190" height="160" fill="#8FB8C9"/><rect x="630" y="440" width="190" height="160" fill="#8FB8C9"/><rect x="880" y="440" width="190" height="160" fill="#8FB8C9"/>
+  <rect x="525" y="460" width="150" height="140" fill="#1A1A1A"/>
+  <g>
+    <rect x="160" y="160" width="880" height="240" fill="#FFD500"/>
+  </g>
+  <text x="210" y="270" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="86" fill="#1A1A1A">БУДМАРКЕТ</text>
+  <rect x="210" y="300" width="480" height="62" rx="8" fill="#1A1A1A"/>
+  <text x="235" y="343" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="30" fill="#FFD500">Відкриття вже в суботу</text>
+  <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3">
+    <circle cx="180" cy="178" r="9"/><circle cx="180" cy="382" r="9"/><circle cx="287" cy="178" r="9"/><circle cx="287" cy="382" r="9"/><circle cx="394" cy="178" r="9"/><circle cx="394" cy="382" r="9"/><circle cx="501" cy="178" r="9"/><circle cx="501" cy="382" r="9"/><circle cx="608" cy="178" r="9"/><circle cx="608" cy="382" r="9"/><circle cx="715" cy="178" r="9"/><circle cx="715" cy="382" r="9"/><circle cx="822" cy="178" r="9"/><circle cx="822" cy="382" r="9"/><circle cx="929" cy="178" r="9"/><circle cx="929" cy="382" r="9"/><circle cx="1036" cy="178" r="9"/><circle cx="1036" cy="382" r="9"/>
+  </g>
+</svg>

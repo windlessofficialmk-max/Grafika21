@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформлення замовлення | Grafika21</title>
+  <meta name="description" content="Форма замовлення поліграфії: заповніть контакти, додайте макет, і менеджер зв’яжеться з вами.">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <!-- Google Fonts лише для заголовків (Unbounded), текстовий шрифт Fixel Text локальний (css/style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;display=swap">
+  <!-- Стилі: спільні та сторінкові -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/order.css">
+  <!-- Скрипти (звичайні, без модулів: сайт працює з file://) -->
+  <script src="js/main.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+  <script src="js/order.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <!-- ===== Хедер: логотип, меню, кнопка замовлення ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+            <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+            <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+            <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+          </g>
+        </svg>
+        <span class="logo__text">Grafika21</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Головна</a></li>
+          <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+          <li class="nav__item"><a class="nav__link" href="portfolio.html">Портфоліо</a></li>
+          <li class="nav__item"><a class="nav__link" href="calculator.html">Калькулятор</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="order.html">Замовити</a>
+      </nav>
+    </div>
+    <div class="cmyk-strip cmyk-strip--thin" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Шапка сторінки замовлення ===== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлібні крихти">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Головна</a></li>
+            <li class="breadcrumbs__item" aria-current="page">Замовлення</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title" id="page-title">Оформлення замовлення</h1>
+        <p class="page-hero__lead">Заповніть форму, і менеджер зв’яжеться з вами, щоб підтвердити деталі, терміни та вартість.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Форма замовлення">
+      <div class="container order">
+        <!-- Блок «Ваш розрахунок» (показується, якщо прийшли з калькулятора) -->
+        <section class="order-summary" id="order-summary" aria-labelledby="order-summary-title" hidden>
+          <div class="order-summary__head">
+            <h2 class="order-summary__title" id="order-summary-title">Ваш розрахунок</h2>
+            <a class="btn btn--outline btn--sm" id="order-summary-edit" href="calculator.html">Змінити</a>
+          </div>
+          <dl class="order-summary__list">
+            <div class="order-summary__item"><dt>Продукція</dt><dd id="os-product">Візитки</dd></div>
+            <div class="order-summary__item"><dt>Формат</dt><dd id="os-format">90×50 мм</dd></div>
+            <div class="order-summary__item"><dt>Папір</dt><dd id="os-paper">300 г/м²</dd></div>
+            <div class="order-summary__item"><dt>Кольоровість</dt><dd id="os-color">4+4</dd></div>
+            <div class="order-summary__item"><dt>Тираж</dt><dd id="os-qty">1 000 шт</dd></div>
+            <div class="order-summary__item"><dt>Опції</dt><dd id="os-options">без опцій</dd></div>
+            <div class="order-summary__item order-summary__item--total"><dt>Сума</dt><dd id="os-total">1 588 грн</dd></div>
+          </dl>
+          <p class="order-summary__warning" id="order-summary-warning" hidden>Продукцію або тираж у формі змінено. Розрахунок вище може не відповідати заявці, менеджер уточнить вартість.</p>
+        </section>
+
+        <div class="order__layout">
+          <!-- Форма замовлення (валідація на JS, тому novalidate) -->
+          <form class="order-form card" id="order-form" novalidate aria-labelledby="order-form-title">
+            <h2 class="order-form__title" id="order-form-title">Дані для замовлення</h2>
+            <p class="order-form__note">Поля, позначені <span class="form-field__required" aria-hidden="true">*</span>, обов’язкові для заповнення.</p>
+
+            <!-- Контактні дані -->
+            <fieldset class="order-form__group">
+              <legend class="order-form__legend">Контактні дані</legend>
+              <div class="order-form__grid">
+                <div class="form-field order-form__full">
+                  <label class="form-field__label" for="order-name">ПІБ <span class="form-field__required" aria-hidden="true">*</span></label>
+                  <input class="form-field__control" type="text" id="order-name" name="name" autocomplete="name" required aria-describedby="order-name-error" placeholder="Петренко Олена Іванівна">
+                  <p class="form-field__error" id="order-name-error" aria-live="polite"></p>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="order-phone">Телефон <span class="form-field__required" aria-hidden="true">*</span></label>
+                  <input class="form-field__control" type="tel" id="order-phone" name="phone" autocomplete="tel" required aria-describedby="order-phone-hint order-phone-error" placeholder="+380 (67) 123 45 67">
+                  <p class="form-field__hint" id="order-phone-hint">Формат +380XXXXXXXXX, пробіли і дужки допускаються.</p>
+                  <p class="form-field__error" id="order-phone-error" aria-live="polite"></p>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="order-email">Email <span class="form-field__required" aria-hidden="true">*</span></label>
+                  <input class="form-field__control" type="email" id="order-email" name="email" autocomplete="email" required aria-describedby="order-email-error" placeholder="name@example.com">
+                  <p class="form-field__error" id="order-email-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Продукція і тираж -->
+            <fieldset class="order-form__group">
+              <legend class="order-form__legend">Замовлення</legend>
+              <div class="order-form__grid">
+                <div class="form-field">
+                  <label class="form-field__label" for="order-product">Продукція <span class="form-field__required" aria-hidden="true">*</span></label>
+                  <select class="form-field__control" id="order-product" name="product" required aria-describedby="order-product-error">
+                    <option value="">Оберіть продукцію</option>
+                    <optgroup label="Оперативний друк">
+                      <option value="vizytky">Візитки</option>
+                      <option value="flyers">Флаєри та листівки</option>
+                      <option value="booklets">Буклети</option>
+                      <option value="calendars">Календарі настінні</option>
+                      <option value="stickers">Наклейки</option>
+                    </optgroup>
+                    <optgroup label="Широкоформатний друк">
+                      <option value="posters">Плакати</option>
+                      <option value="banners">Банери</option>
+                      <option value="rollup">Роль-апи</option>
+                    </optgroup>
+                    <optgroup label="Сувенірна продукція">
+                      <option value="tshirts">Футболки з друком</option>
+                      <option value="mugs">Чашки з друком</option>
+                      <option value="notebooks">Блокноти з логотипом</option>
+                    </optgroup>
+                    <optgroup label="Послуги">
+                      <option value="design">Розробка дизайну</option>
+                      <option value="lamination">Ламінування</option>
+                      <option value="binding">Брошурування</option>
+                    </optgroup>
+                  </select>
+                  <p class="form-field__error" id="order-product-error" aria-live="polite"></p>
+                </div>
+                <div class="form-field">
+                  <label class="form-field__label" for="order-qty">Тираж, шт <span class="form-field__required" aria-hidden="true">*</span></label>
+                  <input class="form-field__control" type="number" id="order-qty" name="qty" min="1" max="10000" step="1" required aria-describedby="order-qty-error" placeholder="Наприклад, 500">
+                  <p class="form-field__error" id="order-qty-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Спосіб отримання -->
+            <fieldset class="order-form__group form-field" id="field-delivery" aria-describedby="order-delivery-error">
+              <legend class="order-form__legend">Спосіб отримання <span class="form-field__required" aria-hidden="true">*</span></legend>
+              <div class="delivery">
+                <label class="check delivery__option">
+                  <input class="check__input" type="radio" name="delivery" value="pickup" id="order-delivery-pickup" required>
+                  <span class="check__text"><strong>Самовивіз</strong><span class="delivery__hint">м. Миколаїв, Пн-Пт 9:00-18:00</span></span>
+                </label>
+                <label class="check delivery__option">
+                  <input class="check__input" type="radio" name="delivery" value="np" id="order-delivery-np">
+                  <span class="check__text"><strong>Нова пошта</strong><span class="delivery__hint">за тарифами перевізника</span></span>
+                </label>
+              </div>
+              <p class="form-field__error" id="order-delivery-error" aria-live="polite"></p>
+
+              <div class="form-field delivery__address" id="field-np" hidden>
+                <label class="form-field__label" for="order-np">Місто і відділення <span class="form-field__required" aria-hidden="true">*</span></label>
+                <input class="form-field__control" type="text" id="order-np" name="np" autocomplete="address-level2" aria-describedby="order-np-error" placeholder="Київ, відділення № 25">
+                <p class="form-field__error" id="order-np-error" aria-live="polite"></p>
+              </div>
+            </fieldset>
+
+            <!-- Макет і коментар -->
+            <fieldset class="order-form__group">
+              <legend class="order-form__legend">Макет і побажання</legend>
+              <div class="form-field" id="field-file">
+                <label class="form-field__label" for="order-file">Файл макету</label>
+                <div class="upload__zone">
+                  <input class="upload__input" type="file" id="order-file" name="file" accept=".pdf,.ai,.cdr,.psd,.tif,.tiff,.jpg,.png" aria-describedby="order-file-hint order-file-error">
+                  <p class="upload__hint" id="order-file-hint">PDF, AI, CDR, PSD, TIFF, JPG або PNG, до 50 МБ. Немає макету? Замовте розробку дизайну.</p>
+                </div>
+                <p class="upload__info" id="order-file-info" hidden>
+                  <span class="upload__name" id="order-file-name">file.pdf</span>
+                  <span class="upload__size" id="order-file-size">0 МБ</span>
+                  <button class="upload__remove" type="button" id="order-file-remove">Прибрати файл</button>
+                </p>
+                <p class="form-field__error" id="order-file-error" aria-live="polite"></p>
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="order-comment">Коментар</label>
+                <textarea class="form-field__control" id="order-comment" name="comment" rows="4" maxlength="1000" placeholder="Терміни, побажання до паперу, кольорів чи пакування"></textarea>
+              </div>
+            </fieldset>
+
+            <!-- Згода і відправка -->
+            <div class="form-field" id="field-consent">
+              <label class="check">
+                <input class="check__input" type="checkbox" id="order-consent" name="consent" required aria-describedby="order-consent-error">
+                <span class="check__text"><span>Я погоджуюся на обробку персональних даних для виконання замовлення <span class="form-field__required" aria-hidden="true">*</span></span></span>
+              </label>
+              <p class="form-field__error" id="order-consent-error" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn--primary order-form__submit" type="submit">Надіслати заявку</button>
+          </form>
+
+          <!-- Бічна інформація -->
+          <aside class="order__aside" aria-labelledby="order-aside-title">
+            <div class="order-info">
+              <h2 class="order-info__title" id="order-aside-title">Що буде далі</h2>
+              <ol class="order-info__steps">
+                <li>Менеджер перевірить заявку і макет протягом робочого дня.</li>
+                <li>Ви отримаєте фінальну вартість і термін виготовлення.</li>
+                <li>Після підтвердження запускаємо друк.</li>
+              </ol>
+            </div>
+            <div class="order-info order-info--accent">
+              <h2 class="order-info__title">Вимоги до макета</h2>
+              <ul class="order-info__list">
+                <li>Кольорова модель CMYK</li>
+                <li>Роздільна здатність від 300 dpi</li>
+                <li>Вильоти під обріз 2 мм з кожного боку</li>
+                <li>Шрифти переведені в криві</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Модальне вікно «Заявку прийнято» ===== -->
+  <div class="modal" id="success-modal" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog success" role="dialog" aria-modal="true" aria-labelledby="success-title" aria-describedby="success-text" tabindex="-1">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрити вікно">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <svg class="success__icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle class="success__circle" cx="32" cy="32" r="30"/>
+        <path class="success__check" d="M19 33l9 9 17-19"/>
+      </svg>
+      <h2 class="modal__title success__title" id="success-title">Заявку прийнято</h2>
+      <p class="success__number">Номер замовлення: <strong id="success-number">G21-0000</strong></p>
+      <p class="success__text" id="success-text">Менеджер зв’яжеться з вами протягом робочого дня.</p>
+      <div class="modal__actions">
+        <button class="btn btn--primary" type="button" data-modal-close data-modal-autofocus>Добре</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Футер: бренд, навігація, контакти, графік ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo logo--light" href="index.html">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <g class="logo__circles">
+              <circle class="logo__circle logo__circle--c" cx="14" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--m" cx="26" cy="14" r="10"/>
+              <circle class="logo__circle logo__circle--y" cx="14" cy="26" r="10"/>
+              <circle class="logo__circle logo__circle--k" cx="26" cy="26" r="10"/>
+            </g>
+          </svg>
+          <span class="logo__text">Grafika21</span>
+        </a>
+        <p class="footer__slogan">Друкуємо ідеї</p>
+        <ul class="social">
+          <li>
+            <a class="social__link" href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="#" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 2.9 11.2c-1 .4-1 1.6.1 1.9l4.5 1.4 1.7 5.3c.3.8 1.2 1 1.8.5l2.5-2.2 4.6 3.4c.7.5 1.6.1 1.8-.7l3-14.4c.2-1.1-.9-2-1.9-1.6zm-3.1 3.6-7.9 7-.3 3.1-1.4-4.4 9.1-5.9c.4-.2.8.1.5.2z" fill="currentColor"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Навігація у футері">
+        <h2 class="footer__title">Навігація</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="calculator.html">Калькулятор</a></li>
+          <li><a href="order.html">Замовлення</a></li>
+          <li><button class="footer__link-btn" type="button" data-modal-open="about-modal">Про нас</button></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Контакти</h2>
+        <address class="footer__contacts">
+          <span>м. Миколаїв, вул. Поліграфічна, 21</span>
+          <a href="tel:+380000000000">+380 (00) 000-00-00</a>
+          <a href="mailto:info@grafika21.example">info@grafika21.example</a>
+        </address>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Графік роботи</h2>
+        <p class="footer__text">Пн-Пт 9:00-18:00<br>Сб, Нд: вихідні</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Grafika21. Демонстраційний сайт курсового проєкту, контакти вигадані.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Модальне вікно «Про нас» ===== -->
+  <div class="modal" id="about-modal" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" tabindex="-1">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрити вікно">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <img class="modal__logo" src="images/logo.svg" alt="Логотип Grafika21" width="180" height="40">
+      <h2 class="modal__title" id="about-modal-title">Про нас</h2>
+      <p class="modal__text">Поліграфічна компанія Grafika21 з 2012 року друкує в Миколаєві все, що потрібно бізнесу і людям: від візиток і флаєрів до банерів, календарів та сувенірної продукції. У нас власний цех цифрового, офсетного і широкоформатного друку, тож ми контролюємо якість на кожному етапі.</p>
+      <p class="modal__text">Ми безкоштовно перевіряємо кожен макет перед друком, підказуємо з вибором паперу і завжди називаємо фінальну ціну до запуску замовлення. Термінові тиражі виконуємо за 24 години, а готову продукцію доставляємо Новою поштою по всій Україні.</p>
+      <ul class="modal__contacts">
+        <li><strong>Адреса:</strong> м. Миколаїв, вул. Поліграфічна, 21</li>
+        <li><strong>Телефон:</strong> <a href="tel:+380000000000">+380 (00) 000-00-00</a></li>
+        <li><strong>Email:</strong> <a href="mailto:info@grafika21.example">info@grafika21.example</a></li>
+        <li><strong>Графік:</strong> Пн-Пт 9:00-18:00</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

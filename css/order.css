@@ -1,0 +1,326 @@
+/* =========================================================
+   Сторінка замовлення: блок розрахунку, форма, модалка успіху
+   ========================================================= */
+
+/* ---------- Блок «Ваш розрахунок» ---------- */
+.order-summary {
+  position: relative;
+  margin-bottom: var(--space-6);
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+}
+
+.order-summary__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.order-summary__title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.order-summary__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-3) var(--space-5);
+  margin: 0;
+}
+
+.order-summary__item dt {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.order-summary__item dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.order-summary__item--total dd {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  color: var(--magenta-text);
+}
+
+.order-summary__warning {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--paper);
+  border-left: 4px solid var(--yellow);
+  border-radius: 6px;
+  font-size: var(--fs-sm);
+}
+
+/* ---------- Розкладка: форма + бічна інформація ---------- */
+.order__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  align-items: start;
+  gap: var(--space-6);
+}
+
+/* ---------- Форма ---------- */
+.order-form {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+.order-form__title {
+  margin-bottom: var(--space-2);
+  font-size: 1.5rem;
+}
+
+.order-form__note {
+  margin: calc(var(--space-5) * -1) 0 0;
+  color: var(--gray);
+}
+
+.order-form__group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.order-form__legend {
+  margin-bottom: var(--space-4);
+  padding: 0;
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.order-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.order-form__full {
+  grid-column: 1 / -1;
+}
+
+.order-form__submit {
+  justify-self: start;
+  min-width: 240px;
+}
+
+/* ---------- Спосіб отримання ---------- */
+.delivery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.delivery__option {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background-color: var(--white);
+  transition: border-color var(--transition);
+}
+
+.delivery__option:hover {
+  border-color: var(--gray);
+}
+
+.delivery__option:has(.check__input:checked) {
+  border-color: var(--magenta);
+}
+
+.delivery__hint {
+  font-size: var(--fs-sm);
+  color: var(--gray);
+}
+
+.form-field--invalid .delivery__option {
+  border-color: var(--error);
+}
+
+.delivery__address {
+  margin-top: var(--space-4);
+}
+
+/* ---------- Завантаження файлу ---------- */
+.upload__zone {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background-color: var(--paper);
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  transition: border-color var(--transition);
+}
+
+.upload__zone:hover,
+.upload__zone:focus-within {
+  border-color: var(--cyan);
+}
+
+.upload__input {
+  max-width: 100%;
+  font-size: var(--fs-sm);
+}
+
+.upload__input::file-selector-button {
+  margin-right: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--ink);
+  border: 0;
+  border-radius: 8px;
+  color: var(--white);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.upload__hint {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--gray);
+}
+
+.upload__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: var(--fs-sm);
+}
+
+.upload__name {
+  min-width: 0;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.upload__size {
+  color: var(--gray);
+}
+
+.upload__remove {
+  margin-left: auto;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--magenta-text);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* ---------- Бічна інформація ---------- */
+.order__aside {
+  display: grid;
+  gap: var(--space-4);
+  position: sticky;
+  top: calc(var(--header-h) + var(--space-5));
+}
+
+.order-info {
+  padding: var(--space-5);
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.order-info--accent {
+  background-color: var(--yellow);
+  border-color: var(--yellow);
+}
+
+.order-info__title {
+  margin-bottom: var(--space-3);
+  font-size: var(--fs-base);
+}
+
+.order-info__steps,
+.order-info__list {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+}
+
+/* ---------- Модальне вікно успіху ---------- */
+.success {
+  max-width: 480px;
+  text-align: center;
+}
+
+.success__icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto var(--space-4);
+}
+
+.success__circle {
+  fill: var(--paper-dark);
+  stroke: var(--success);
+  stroke-width: 3;
+}
+
+.success__check {
+  fill: none;
+  stroke: var(--success);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.success__title {
+  padding: 0;
+}
+
+.success__number strong {
+  font-family: var(--font-heading);
+  color: var(--magenta-text);
+}
+
+.success .modal__actions {
+  justify-content: center;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 991.98px) {
+  .order__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .order__aside {
+    position: static;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .order-summary {
+    padding: var(--space-4);
+  }
+
+  .order-form {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .order-form__grid,
+  .delivery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .order-form__submit {
+    justify-self: stretch;
+    min-width: 0;
+  }
+}

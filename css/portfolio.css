@@ -1,0 +1,211 @@
+/* =========================================================
+   Сторінка портфоліо: мозаїчна сітка робіт і лайтбокс
+   ========================================================= */
+
+/* ---------- Сітка CSS Grid: рівні плитки ---------- */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 260px;
+  gap: var(--space-4);
+  list-style: none;
+}
+
+.portfolio-grid__item {
+  min-width: 0;
+}
+
+/* ---------- Плитка роботи (кнопка, що відкриває лайтбокс) ---------- */
+.work {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--paper-dark);
+  border: 0;
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+
+.work__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work__caption {
+  position: absolute;
+  left: var(--space-3);
+  right: var(--space-3);
+  bottom: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--ink);
+  border-radius: var(--radius);
+  color: var(--white);
+}
+
+.work__category {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.work__title {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ---------- Заклик до дії ---------- */
+.portfolio-cta {
+  text-align: center;
+}
+
+.portfolio-cta__title {
+  margin-bottom: var(--space-3);
+}
+
+.portfolio-cta__text {
+  margin-bottom: var(--space-5);
+  color: var(--gray);
+}
+
+/* ---------- Лайтбокс ---------- */
+.lightbox__dialog {
+  max-width: 1080px;
+  padding: var(--space-7) var(--space-6) var(--space-6);
+}
+
+.lightbox__figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-6);
+  margin: 0;
+}
+
+.lightbox__media {
+  background-color: var(--white);
+  border-radius: var(--radius);
+}
+
+.lightbox__img {
+  width: 100%;
+  border-radius: 4px;
+  max-height: calc(100vh - 220px);
+  object-fit: contain;
+  background-color: var(--paper-dark);
+}
+
+.lightbox__counter {
+  margin-bottom: var(--space-2);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--magenta-text);
+}
+
+.lightbox__title {
+  font-size: 1.375rem;
+}
+
+.lightbox__desc {
+  color: var(--gray);
+}
+
+.lightbox__meta {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+  padding: var(--space-4);
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.lightbox__meta-row {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.lightbox__meta dt {
+  color: var(--gray);
+}
+
+.lightbox__meta dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.lightbox__hint {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--gray);
+}
+
+/* Стрілки попередня/наступна */
+.lightbox__nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.lightbox__arrow {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background-color: var(--ink);
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--white);
+  transition: background-color var(--transition);
+}
+
+.lightbox__arrow:hover {
+  background-color: var(--magenta);
+}
+
+.lightbox__arrow svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 991.98px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lightbox__figure {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
+  .lightbox__img {
+    max-height: 50vh;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lightbox__dialog {
+    padding: var(--space-7) var(--space-4) var(--space-4);
+  }
+
+  .lightbox__nav {
+    justify-content: space-between;
+  }
+}

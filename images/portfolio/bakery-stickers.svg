@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>Наклейки пекарні «Колосок»</title>
+  <rect width="800" height="600" fill="#FFF3C4"/>
+  <g>
+    <path d="M120 120 L420 100 L450 560 L150 580 Z" fill="#C9A27A"/>
+  </g>
+  <g>
+    <circle cx="285" cy="300" r="110" fill="#FFD500"/>
+  </g>
+  <circle cx="285" cy="300" r="100" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-dasharray="5 6"/>
+  <path d="M285 349.5 V250.5" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="269.6" cy="264.8" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(-30 269.6 264.8)"/><ellipse cx="269.6" cy="284.6" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(-30 269.6 284.6)"/><ellipse cx="269.6" cy="304.40000000000003" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(-30 269.6 304.40000000000003)"/><ellipse cx="300.4" cy="264.8" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(30 300.4 264.8)"/><ellipse cx="300.4" cy="284.6" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(30 300.4 284.6)"/><ellipse cx="300.4" cy="304.40000000000003" rx="12.1" ry="22.0" fill="#1A1A1A" transform="rotate(30 300.4 304.40000000000003)"/>
+  <g>
+    <circle cx="560" cy="190" r="80" fill="#1A1A1A"/>
+  </g>
+  <circle cx="560" cy="190" r="70" fill="none" stroke="#FFD500" stroke-width="3" stroke-dasharray="5 6"/>
+  <path d="M560 226.0 V154.0" stroke="#FFD500" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="548.8" cy="164.4" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(-30 548.8 164.4)"/><ellipse cx="548.8" cy="178.8" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(-30 548.8 178.8)"/><ellipse cx="548.8" cy="193.2" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(-30 548.8 193.2)"/><ellipse cx="571.2" cy="164.4" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(30 571.2 164.4)"/><ellipse cx="571.2" cy="178.8" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(30 571.2 178.8)"/><ellipse cx="571.2" cy="193.2" rx="8.8" ry="16.0" fill="#FFD500" transform="rotate(30 571.2 193.2)"/>
+  <g>
+    <circle cx="600" cy="420" r="95" fill="#E6007E"/>
+  </g>
+  <circle cx="600" cy="420" r="85" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="5 6"/>
+  <path d="M600 462.75 V377.25" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="586.7" cy="389.6" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(-30 586.7 389.6)"/><ellipse cx="586.7" cy="406.70000000000005" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(-30 586.7 406.70000000000005)"/><ellipse cx="586.7" cy="423.8" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(-30 586.7 423.8)"/><ellipse cx="613.3" cy="389.6" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(30 613.3 389.6)"/><ellipse cx="613.3" cy="406.70000000000005" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(30 613.3 406.70000000000005)"/><ellipse cx="613.3" cy="423.8" rx="10.45" ry="19.0" fill="#FFFFFF" transform="rotate(30 613.3 423.8)"/>
+  <g>
+    <circle cx="450" cy="520" r="50" fill="#FFFFFF"/>
+  </g>
+  <circle cx="450" cy="520" r="40" fill="none" stroke="#E6007E" stroke-width="3" stroke-dasharray="5 6"/>
+  <path d="M450 542.5 V497.5" stroke="#E6007E" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="443.0" cy="504.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(-30 443.0 504.0)"/><ellipse cx="443.0" cy="513.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(-30 443.0 513.0)"/><ellipse cx="443.0" cy="522.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(-30 443.0 522.0)"/><ellipse cx="457.0" cy="504.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(30 457.0 504.0)"/><ellipse cx="457.0" cy="513.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(30 457.0 513.0)"/><ellipse cx="457.0" cy="522.0" rx="5.5" ry="10.0" fill="#E6007E" transform="rotate(30 457.0 522.0)"/>
+  
+  <text x="285" y="440" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="26" fill="#1A1A1A">КОЛОСОК</text>
+</svg>

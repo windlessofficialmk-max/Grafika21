@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <title>Мокап блокнота</title>
+  <rect width="400" height="300" fill="#FFF5C7"/>
+  <g>
+    <rect x="125" y="40" width="170" height="226" rx="8" fill="#00A3E0"/>
+  </g>
+  <rect x="160" y="110" width="110" height="70" rx="6" fill="#FFFFFF"/>
+    <g style="isolation:isolate">
+      <circle cx="176" cy="128" r="9" fill="#00A3E0" style="mix-blend-mode:multiply"/>
+      <circle cx="187" cy="128" r="9" fill="#E6007E" style="mix-blend-mode:multiply"/>
+      <circle cx="176" cy="139" r="9" fill="#FFD500" style="mix-blend-mode:multiply"/>
+      <circle cx="187" cy="139" r="9" fill="#1A1A1A" style="mix-blend-mode:multiply"/>
+    </g>
+    <rect x="206" y="126" width="50" height="7" rx="4" fill="#1A1A1A"/>
+    <rect x="206" y="140" width="36" height="7" rx="4" fill="#1A1A1A"/>
+  <rect x="262" y="40" width="10" height="226" fill="#1A1A1A"/>
+  <g fill="none" stroke="#1A1A1A" stroke-width="3">
+    <path d="M132 56 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 72 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 88 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 104 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 120 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 136 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 152 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 168 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 184 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 200 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 216 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 232 h-16 a5 5 0 0 0 0 10 h16"/><path d="M132 248 h-16 a5 5 0 0 0 0 10 h16"/>
+  </g>
+</svg>

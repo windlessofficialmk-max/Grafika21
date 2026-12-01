@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <title>Футболки «Миколаїв Run»</title>
+  <rect width="800" height="600" fill="#FFF5C7"/>
+  <g transform="translate(-70 40) rotate(-8 200 300)">
+    <path d="M140 140 L190 120 Q200 150 260 150 Q320 150 330 120 L380 140 L440 200 L400 240 L380 225 L380 480 L140 480 L140 225 L120 240 L80 200 Z" fill="#00A3E0"/>
+    <text x="260" y="300" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="44" fill="#1A1A1A">RUN</text>
+    <text x="260" y="340" text-anchor="middle" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="18" fill="#1A1A1A">МИКОЛАЇВ 2026</text>
+    <circle cx="260" cy="400" r="26" fill="none" stroke="#1A1A1A" stroke-width="5"/>
+    <text x="260" y="410" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">21</text>
+  </g><g transform="translate(250 30) rotate(8 200 300)">
+    <path d="M140 140 L190 120 Q200 150 260 150 Q320 150 330 120 L380 140 L440 200 L400 240 L380 225 L380 480 L140 480 L140 225 L120 240 L80 200 Z" fill="#FFD500"/>
+    <text x="260" y="300" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="44" fill="#1A1A1A">RUN</text>
+    <text x="260" y="340" text-anchor="middle" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="18" fill="#1A1A1A">МИКОЛАЇВ 2026</text>
+    <circle cx="260" cy="400" r="26" fill="none" stroke="#1A1A1A" stroke-width="5"/>
+    <text x="260" y="410" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">21</text>
+  </g><g transform="translate(90 -10) rotate(0 200 300)">
+    <path d="M140 140 L190 120 Q200 150 260 150 Q320 150 330 120 L380 140 L440 200 L400 240 L380 225 L380 480 L140 480 L140 225 L120 240 L80 200 Z" fill="#E6007E"/>
+    <text x="260" y="300" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="44" fill="#FFFFFF">RUN</text>
+    <text x="260" y="340" text-anchor="middle" font-family="'Fixel Text', Arial, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">МИКОЛАЇВ 2026</text>
+    <circle cx="260" cy="400" r="26" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <text x="260" y="410" text-anchor="middle" font-family="Unbounded, 'Arial Black', Arial, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">21</text>
+  </g>
+</svg>
